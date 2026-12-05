@@ -1,0 +1,541 @@
+{
+  "profile": {
+    "name": "Fransel Manuhutu",
+    "firstName": "Fransel",
+    "brand": "fransel",
+    "role": "ASN Programmer",
+    "location": "Timika, Papua Tengah, Indonesia",
+    "available": true,
+    "portrait": "/images/portrait.webp",
+    "portraitHover": "/images/portrait-symbiote.webp",
+    "intro": "Membangun sistem informasi dan aplikasi web untuk mendukung digitalisasi kerja instansi pemerintah.",
+    "about": "Saya Fransel, PNS di BPBD Kabupaten Mimika dan freelance software engineer serta web developer sejak 2018. Lebih dari 1,5 tahun pengalaman di bidang K3 dan ESG membuat saya terbiasa melihat sistem dari sisi operasional, bukan hanya dari kodenya.",
+    "aboutMore": "Saya membangun sistem informasi yang membuat pekerjaan lapangan dan administrasi lebih cepat dan tertib. Saat ini saya juga menempuh double degree S1 Sistem Informasi di Universitas Terbuka.",
+    "email": "fransel.manuhutu@gmail.com",
+    "github": "",
+    "instagram": "",
+    "linkedin": "https://id.linkedin.com/in/franselmanuhutu"
+  },
+  "pages": {
+    "heroGreeting": "Hai, saya",
+    "heroLineOne": "ASN",
+    "heroLineTwo": "Programmer.",
+    "heroEyebrow": "SISTEM INFORMASI. APLIKASI WEB. DAMPAK NYATA.",
+    "aboutTitle": "Lebih dari sekadar kode.",
+    "aboutHeadline": "Pengembang yang paham lapangan.\nPegawai yang suka teknologi.",
+    "educationTitle": "Pendidikan formal.",
+    "educationDescription": "Jenjang studi dan program yang membentuk dasar keilmuan saya.",
+    "frameworksTitle": "Teknologi yang saya pakai.",
+    "frameworksDescription": "Pilih satu untuk mengenalnya lebih dekat.",
+    "skillsTitle": "Kemampuan utama.\nDibangun dari lapangan.",
+    "projectsTitle": "Karya pilihan.",
+    "projectsDescription": "Sistem yang sudah berjalan dan digunakan instansi.",
+    "contactTitle": "Punya proyek?\nMari berdiskusi.",
+    "contactDescription": "Terbuka untuk kolaborasi pengembangan sistem informasi dan aplikasi web.",
+    "footerNote": "Dirancang dengan teliti. Dibangun dengan serius."
+  },
+  "card": {
+    "heading": "PNS · FREELANCE",
+    "roleText": "",
+    "mark": "*",
+    "titleLineOne": "ASN",
+    "titleLineTwo": "PROGRAMMER",
+    "editionLabel": "SEJAK",
+    "editionYear": "2018",
+    "portrait": "/images/card-portrait.webp",
+    "portraitHover": "/images/card-portrait-hover.webp",
+    "photoCaption": "DIGITALISASI UNTUK PEMERINTAHAN.",
+    "displayName": "",
+    "identifier": "01 / IDN",
+    "footerLineOne": "BANGUN DENGAN TELITI.",
+    "footerLineTwo": "BEKERJA DENGAN HATI.",
+    "strapText": "PELAYANAN + K3 + DIGITAL",
+    "brandText": "",
+    "logoImage": "",
+    "signatureText": "Fransel",
+    "signatureImage": "",
+    "accentColor": "#c8102e",
+    "paperColor": "#deded0",
+    "dragHint": "Tarik kartunya. Ada cerita di setiap gerakan.",
+    "keyboardHint": "Drag / arrow keys. Home to reset.",
+    "resetLabel": "Reset posisi kartu"
+  },
+  "copy": {
+    "navHome": "Beranda",
+    "navAbout": "Tentang",
+    "navProjects": "Karya",
+    "navContact": "Kontak",
+    "heroExplore": "Lihat karya saya",
+    "heroContact": "Hubungi saya",
+    "findMe": "TEMUKAN SAYA DI",
+    "scrollLabel": "GULIR UNTUK MELIHAT",
+    "heroLocationLabel": "BERBASIS DI",
+    "aboutEyebrow": "DI BALIK SISTEM",
+    "aboutSmallGreeting": "Sedikit tentang saya",
+    "aboutMeet": "Senang bertemu",
+    "aboutLearning": "Terus belajar. Terus membangun.",
+    "aboutToolkit": "Alat kerja saya",
+    "educationEyebrow": "PENDIDIKAN",
+    "skillsEyebrow": "YANG SAYA BAWA",
+    "skillsDescription": "Teknologi yang rapi.\nPengalaman yang membumi.",
+    "frameworksEyebrow": "ALAT DI BALIK KARYA",
+    "projectsEyebrow": "BEBERAPA KARYA SAYA",
+    "filterAll": "Semua Karya",
+    "filterWeb": "Web Development",
+    "filterDesign": "Sistem Informasi",
+    "projectsFootnote": "Kerja baik lahir dari diskusi yang baik.",
+    "projectsConversation": "Mari mulai",
+    "contactEyebrow": "MARI BEKERJA SAMA",
+    "contactAvailable": "Terbuka untuk kolaborasi",
+    "contactBusy": "Sedang fokus pada proyek berjalan",
+    "contactFormIntro": "Ceritakan sedikit tentang ide Anda.",
+    "contactName": "Nama kamu",
+    "contactNamePlaceholder": "Siapa nama kamu?",
+    "contactEmail": "Alamat email",
+    "contactEmailPlaceholder": "hello@you.com",
+    "contactMessage": "Apa yang ingin kamu sampaikan?",
+    "contactMessagePlaceholder": "Ceritakan ide, proyek, atau sekadar menyapa...",
+    "contactPrivacy": "Tidak ada spam. Hanya percakapan yang baik.",
+    "contactSubmit": "Kirim pesan",
+    "contactSending": "Mengirim...",
+    "contactSuccessEyebrow": "DIMULAI DARI SAPAAN",
+    "contactSuccessTitle": "Pesanmu sudah masuk.",
+    "contactSuccessBody": "Terima kasih sudah menyapa. Saya akan membalas lewat email yang kamu berikan.",
+    "contactAnother": "Kirim pesan lainnya",
+    "footerSignoff": "TERUS PENASARAN.\nTERUS MEMBANGUN.",
+    "footerCredit": "Dirancang dan dibangun dengan teliti.",
+    "footerAdmin": "Akses studio",
+    "loadingCaption": "SEBENTAR. KARYA SEDANG DIMUAT.",
+    "projectBack": "Kembali ke karya pilihan",
+    "projectConcept": "Proyek sistem informasi",
+    "projectIdea": "LATAR BELAKANG",
+    "projectIdeaTitle": "Masalah nyata.\nSolusi yang dibangun.",
+    "projectApproach": "Pendekatan",
+    "projectUpNext": "SELANJUTNYA",
+    "galleryLabel": "Lihat lebih dekat",
+    "projectView": "LIHAT PROYEK",
+    "projectEmpty": "Belum ada karya di kategori ini.",
+    "projectDiscipline": "BIDANG",
+    "projectToolkit": "TEKNOLOGI",
+    "projectYear": "TAHUN",
+    "projectVisit": "Kunjungi situs"
+  },
+  "education": [
+    {
+      "id": "double-degree",
+      "kind": "education",
+      "school": "Universitas Terbuka",
+      "degree": "S1 Sistem Informasi (Double Degree)",
+      "period": "Sedang berjalan",
+      "location": "Indonesia",
+      "description": "Mendalami analisis sistem, pemodelan proses bisnis, dan pengembangan solusi digital.",
+      "logo": "/images/logo-ut.webp"
+    },
+    {
+      "id": "university",
+      "kind": "education",
+      "school": "Universitas Pattimura",
+      "degree": "S.Pi. Agrobisnis Perikanan",
+      "period": "2018 - 2022",
+      "location": "Ambon",
+      "description": "IPK 3,81/4,00, yudisium Pujian. Pertukaran mahasiswa Permata Sakti di Universitas Negeri Semarang dan Universitas Jambi (2020).",
+      "logo": "/images/logo-unpatti.webp"
+    },
+    {
+      "id": "bpbd",
+      "kind": "experience",
+      "school": "BPBD Kabupaten Mimika",
+      "degree": "PNS · Bidang Pemadam Kebakaran",
+      "period": "Sekarang",
+      "location": "Timika, Papua Tengah",
+      "description": "Operator Damkar. Mengembangkan Damkar's App, Sistem Absensi Damkar Digital, dan Sistem Workflow Pemerintah Kabupaten Mimika.",
+      "logo": "/images/logo-bpbd.webp"
+    },
+    {
+      "id": "freelance",
+      "kind": "experience",
+      "school": "Freelance Software Engineer & Web Developer",
+      "degree": "Pengembangan sistem informasi dan aplikasi web",
+      "period": "2018 - Sekarang",
+      "location": "Indonesia",
+      "description": "Menerjemahkan kebutuhan instansi menjadi aplikasi dan sistem informasi, termasuk SILANTAS Dinas Peternakan.",
+      "logo": ""
+    },
+    {
+      "id": "aruna",
+      "kind": "experience",
+      "school": "Aruna Indonesia (PT Jaring Aruna Dagang Indonesia)",
+      "degree": "Assistant ESG Manager",
+      "period": "Des 2022 - 2024",
+      "location": "Jayapura, Papua",
+      "description": "Program pengelolaan limbah pelabuhan dan pelatihan keselamatan untuk warga lokal. Klaim: limbah pelabuhan turun 20% dalam enam bulan, pelanggaran keselamatan turun 25%.",
+      "logo": "/images/logo-aruna.webp"
+    },
+    {
+      "id": "bri",
+      "kind": "experience",
+      "school": "PT Bank Rakyat Indonesia (Persero) Tbk.",
+      "degree": "Management Ranger · Program MSIB Kampus Merdeka",
+      "period": "Feb - Agu 2022",
+      "location": "Indonesia",
+      "description": "Magang bersertifikat dengan predikat Sangat Memuaskan (nilai 92,41). Terlibat dalam strategi ESG dan program BRI Goes to Village.",
+      "logo": "/images/logo-bri.webp"
+    },
+    {
+      "id": "dpm",
+      "kind": "organization",
+      "school": "Dewan Perwakilan Mahasiswa Fakultas Perikanan dan Ilmu Kelautan",
+      "degree": "Ketua Divisi Komunikasi dan Informasi",
+      "period": "Okt 2021 - Ags 2022",
+      "location": "Ambon",
+      "description": "Membuat logo PKKMB 2022 dan lebih dari 20 infografis. Menginisiasi Turnamen E-sport Fakultas.",
+      "logo": "/images/logo-dpm.webp"
+    },
+    {
+      "id": "hmj",
+      "kind": "organization",
+      "school": "Himpunan Mahasiswa Jurusan Agrobisnis Perikanan",
+      "degree": "Ketua Divisi Komunikasi dan Informasi",
+      "period": "Jun 2020 - Ags 2021",
+      "location": "Ambon",
+      "description": "Mendesain seragam organisasi dan lebih dari 40 infografis tentang organisasi serta isu perikanan dan kelautan.",
+      "logo": "/images/logo-hmj.webp"
+    },
+    {
+      "id": "asn",
+      "kind": "achievement",
+      "school": "ASN Innovation Challenge 2026",
+      "degree": "Juara 1 · Inovasi Tata Kelola Pemerintahan",
+      "period": "2026",
+      "location": "Kabupaten Mimika",
+      "description": "Juara 1 kompetisi inovasi ASN tingkat Kabupaten Mimika, dengan medali dan penghargaan dari Bupati.",
+      "logo": ""
+    },
+    {
+      "id": "siap",
+      "kind": "achievement",
+      "school": "Social Innovation Acceleration Program (SIAP)",
+      "degree": "Juara 2 · Kompetisi Inovasi Konsep Bisnis",
+      "period": "2022",
+      "location": "Indonesia",
+      "description": "Bersama lima anggota tim.",
+      "logo": ""
+    },
+    {
+      "id": "demta",
+      "kind": "achievement",
+      "school": "Proyek Mini Plant Desa Demta",
+      "degree": "Proyek sosial bersama pemerintah desa dan perusahaan swasta",
+      "period": "2024",
+      "location": "Jayapura, Papua",
+      "description": "Memperpendek rantai pasar nelayan. Klaim: biaya operasional nelayan turun hingga 45%, pencapaian KPI bulanan lebih dari 125%.",
+      "logo": ""
+    },
+    {
+      "id": "excel",
+      "kind": "achievement",
+      "school": "Pelatihan Microsoft Excel Desa Batu Meja",
+      "degree": "Pelatihan untuk lebih dari 50 pemuda",
+      "period": "2024",
+      "location": "Ambon",
+      "description": "Dari dasar hingga menengah. Tingkat kelulusan 90%.",
+      "logo": ""
+    },
+    {
+      "id": "msib",
+      "kind": "achievement",
+      "school": "Pembicara Utama MSIB Kampus Merdeka",
+      "degree": "Kementerian Pendidikan dan Kebudayaan",
+      "period": "2024",
+      "location": "Indonesia",
+      "description": "Menyampaikan peluang dan manfaat program kepada lebih dari 100 peserta.",
+      "logo": ""
+    },
+    {
+      "id": "k3",
+      "kind": "achievement",
+      "school": "Pembinaan Norma K3 & Teknik K3 Rigger",
+      "degree": "Calon Ahli K3 · Operator K3 Rigger (Juru Ikat)",
+      "period": "2023",
+      "location": "Indonesia",
+      "description": "Pembinaan norma K3 (Permenaker 02/1992) dan teknik K3 pesawat angkat dan angkut (Permenaker 8/2020).",
+      "logo": ""
+    },
+    {
+      "id": "iso",
+      "kind": "achievement",
+      "school": "Sertifikasi ISO 14001, ISO 45001, ISO 9001 & SMK3",
+      "degree": "Awareness Training · Tes kompetensi A (100/100)",
+      "period": "2023",
+      "location": "Online",
+      "description": "Pelatihan dari Mindo Education dengan nilai A pada setiap materi.",
+      "logo": ""
+    },
+    {
+      "id": "mutu",
+      "kind": "achievement",
+      "school": "Pelatihan Mutu & Keamanan Pangan",
+      "degree": "ISO 22000 · GMP · HACCP · SSOP · Quality Control",
+      "period": "2023",
+      "location": "Indonesia",
+      "description": "Pelatihan Food Safety Management System dan alat kendali mutu.",
+      "logo": ""
+    },
+    {
+      "id": "csr",
+      "kind": "achievement",
+      "school": "Corporate Responsibility in Marine Environments",
+      "degree": "Sustainability Business in Practice",
+      "period": "2024",
+      "location": "Indonesia",
+      "description": "Pelatihan CSR dan bisnis berkelanjutan.",
+      "logo": ""
+    },
+    {
+      "id": "gis",
+      "kind": "achievement",
+      "school": "GIS Training: QGIS",
+      "degree": "Spatial Data Mining Processing",
+      "period": "2023",
+      "location": "Indonesia",
+      "description": "Pelatihan pemrosesan data spasial dengan QGIS.",
+      "logo": ""
+    },
+    {
+      "id": "ppa",
+      "kind": "achievement",
+      "school": "Beasiswa Peningkatan Prestasi Akademik (PPA)",
+      "degree": "Beasiswa mahasiswa berprestasi",
+      "period": "2019",
+      "location": "Universitas Pattimura",
+      "description": "Diberikan kepada mahasiswa berprestasi di fakultas.",
+      "logo": ""
+    },
+    {
+      "id": "olimpiade",
+      "kind": "achievement",
+      "school": "Olimpiade Biologi tingkat Universitas",
+      "degree": "Juara 3 · Mewakili Maluku",
+      "period": "2019",
+      "location": "Ambon",
+      "description": "Terpilih mewakili Maluku dalam Olimpiade Biologi Wilayah Maluku dan Maluku Utara.",
+      "logo": ""
+    },
+    {
+      "id": "basarnas",
+      "kind": "achievement",
+      "school": "Badan SAR Nasional (BASARNAS)",
+      "degree": "Diklat SAR",
+      "period": "Pelatihan",
+      "location": "Indonesia",
+      "description": "Mengikuti diklat dari Badan SAR Nasional.",
+      "logo": ""
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "react",
+      "name": "React",
+      "category": "UI LIBRARY",
+      "description": "Antarmuka yang terasa hidup, dirangkai dari komponen yang reusable.",
+      "symbol": "react",
+      "logo": ""
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "TYPED JAVASCRIPT",
+      "description": "Kode yang lebih jelas dan aman untuk dirawat seiring sistem berkembang.",
+      "symbol": "typescript",
+      "logo": ""
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "category": "WEB LANGUAGE",
+      "description": "Bahasa utama untuk logika di sisi klien dan interaksi web.",
+      "symbol": "javascript",
+      "logo": ""
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "SERVER RUNTIME",
+      "description": "Menghubungkan antarmuka dengan data, autentikasi, dan layanan server.",
+      "symbol": "nodejs",
+      "logo": ""
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "BACKEND & SCRIPTING",
+      "description": "Pengolahan data, otomatisasi, dan pengembangan layanan.",
+      "symbol": "python",
+      "logo": ""
+    },
+    {
+      "id": "postgres",
+      "name": "PostgreSQL",
+      "category": "DATABASE",
+      "description": "Basis data yang andal untuk menyimpan data kejadian, arsip, dan absensi.",
+      "symbol": "postgres",
+      "logo": ""
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "category": "CSS FRAMEWORK",
+      "description": "Sistem styling yang konsisten di berbagai ukuran layar.",
+      "symbol": "tailwind",
+      "logo": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "frontend",
+      "title": "Software & Web Development",
+      "description": "Aplikasi web yang cepat, responsif, dan mudah dirawat.",
+      "tools": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "PostgreSQL",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "design",
+      "title": "Sistem Informasi & Digitalisasi",
+      "description": "Menerjemahkan kebutuhan instansi menjadi sistem yang jelas dan mudah dipakai.",
+      "tools": [
+        "Analisis Kebutuhan",
+        "Pemetaan Proses Bisnis",
+        "Sistem Workflow",
+        "Absensi Digital",
+        "Arsip Digital",
+        "Manajemen Proyek"
+      ]
+    },
+    {
+      "id": "motion",
+      "title": "K3, ESG & Keberlanjutan",
+      "description": "Pengalaman di bidang K3, lingkungan, dan pemberdayaan masyarakat.",
+      "tools": [
+        "ISO 14001",
+        "ISO 45001",
+        "ISO 9001",
+        "Manajemen Risiko",
+        "Kepatuhan Regulasi",
+        "Pelaporan Keberlanjutan",
+        "CSR",
+        "EIA"
+      ]
+    },
+    {
+      "id": "multimedia",
+      "title": "Data & Multimedia",
+      "description": "Analisis data, pemetaan, dan produksi konten visual.",
+      "tools": [
+        "QGIS",
+        "ArcGIS",
+        "SPSS",
+        "Surfer",
+        "Microsoft Office",
+        "Adobe Premiere",
+        "Adobe After Effects",
+        "CorelDRAW",
+        "Canva",
+        "OBS"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "damkar-app",
+      "slug": "damkars-app",
+      "title": "Damkar's App",
+      "category": "Web Development",
+      "year": "2025",
+      "summary": "Pencatatan kejadian damkar dan peta rawan kebakaran per distrik.",
+      "description": "Aplikasi pencatatan kejadian damkar yang menggantikan buku register fisik. Menampilkan jumlah kejadian kebakaran dan non-kebakaran, peta rawan kebakaran per distrik (18 distrik), dan arsip digital pegawai. Data kejadian juga dipakai untuk infografis edukasi publik. Dapat diakses lewat tautan tanpa perlu diunduh.",
+      "challenge": "Data yang sebelumnya tersimpan di buku register kini bisa diolah dalam hitungan detik. Klaim: rekap bertanda tangan selesai sekitar 5 menit, dari sebelumnya sekitar 3 hari.",
+      "image": "/images/project-damkar-app.webp",
+      "gallery": [
+        "/images/gallery-damkar-1.webp",
+        "/images/gallery-damkar-2.webp"
+      ],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "url": "",
+      "featured": true
+    },
+    {
+      "id": "absensi",
+      "slug": "absensi-damkar-digital",
+      "title": "Sistem Absensi Damkar Digital",
+      "category": "Sistem Informasi",
+      "year": "2026",
+      "summary": "Absensi harian pegawai per regu dengan dashboard real time.",
+      "description": "Dashboard absensi harian yang menampilkan status pegawai (hadir, off, sakit, tanpa keterangan, izin, dinas luar) untuk setiap regu. Dilengkapi leaderboard regu bulanan berdasarkan rasio kehadiran, serta rekap bulanan dan periode. Setiap pegawai memiliki akun sendiri untuk memeriksa kehadirannya.",
+      "challenge": "Menggantikan rekap kehadiran di grup WhatsApp dan buku besar. Klaim: pegawai yang tidak percaya absennya turun dari 10 sampai 15 orang per bulan menjadi sekitar 1 orang, dan komplain hampir tidak ada.",
+      "image": "/images/project-absensi.webp",
+      "gallery": [],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "url": "",
+      "featured": false
+    },
+    {
+      "id": "silantas",
+      "slug": "silantas-peternakan",
+      "title": "SILANTAS Dinas Peternakan",
+      "category": "Sistem Informasi",
+      "year": "2026",
+      "summary": "Portal arus niaga dan gerak hewan, produk hewan, dan olahannya di Kabupaten Mimika.",
+      "description": "Sistem update arus niaga dan gerak hewan, produk hewan, dan olahannya untuk Dinas Peternakan dan Kesehatan Hewan Kabupaten Mimika. Berisi catatan arus, rekapitulasi, dan informasi komoditas, sebagai portal informasi dan pengawasan terpadu lalu lintas hewan yang masuk dan keluar Kabupaten Mimika.",
+      "challenge": "Satu sistem dan satu data untuk memantau arus hewan hidup dan produk olahannya secara terpadu.",
+      "image": "/images/project-silantas.webp",
+      "gallery": [],
+      "tools": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL"
+      ],
+      "url": "https://lalin.isikhnas.co.id",
+      "featured": false
+    },
+    {
+      "id": "workflow",
+      "slug": "generator-spt-spd",
+      "title": "Generator SPT & SPD",
+      "category": "Sistem Informasi",
+      "year": "2026",
+      "summary": "Pembuat Surat Tugas (SPT) dan Surat Perjalanan Dinas (SPD) untuk BPBD Kabupaten Mimika.",
+      "description": "Sistem untuk membuat SPT dan SPD secara cepat. Sekali isi data, dokumen dapat dibuat berkali-kali, diunduh dalam format PDF dan Excel, dan data tersimpan otomatis di perangkat. Bagian dari sistem workflow administrasi di lingkungan BPBD.",
+      "challenge": "Mengurangi pengetikan ulang dokumen perjalanan dinas yang berulang setiap kegiatan.",
+      "image": "/images/project-workflow.webp",
+      "gallery": [],
+      "tools": [
+        "React",
+        "TypeScript"
+      ],
+      "url": "",
+      "featured": false
+    }
+  ],
+  "settings": {
+    "languageMode": false,
+    "language": "id"
+  }
+}
